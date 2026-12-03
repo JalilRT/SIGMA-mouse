@@ -3,8 +3,6 @@ Code for reproducing the mouse adaptation of the SIGMA atlas for rats
 
 ## Repository structure
 
-Following the layout of [Enigma_Cerebellum](https://github.com/JalilRT/Enigma_Cerebellum):
-
 ```text
 Code/        Five empty, numbered Jupyter notebooks for the analysis workflow
 Figures/     Generated figures
