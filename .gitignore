@@ -1,0 +1,19 @@
+# Local data
+/Data/
+
+# Notebook checkpoints and Python environments
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+*.pyc
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.Rproj.user/
+
+# Operating system files
+.DS_Store
+desktop.ini
